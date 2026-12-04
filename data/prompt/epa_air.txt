@@ -1,0 +1,1 @@
+EPA-Air is an irregular multimodal air quality forecasting dataset derived from outdoor environmental sensor networks. Each entity is a U.S. county. The multivariate time series records air quality and meteorological variables, while the paired text summarizes environmental reports and air quality context within the history window.

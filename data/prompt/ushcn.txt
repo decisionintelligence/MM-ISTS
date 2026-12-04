@@ -1,0 +1,1 @@
+The USHCN dataset consists of irregularly sampled multivariate time series data from climate monitoring stations, containing 5 distinct climate variables including snowfall, snow depth, precipitation, maximum temperature, and minimum temperature

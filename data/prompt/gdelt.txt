@@ -1,0 +1,1 @@
+GDELT is an irregular multimodal global event forecasting dataset derived from news event streams. Each entity represents a country-topic event series, such as agriculture or labor events. The time series includes Goldstein scale, number of mentions, number of sources, number of articles, and average tone, paired with textual summaries of related news events.

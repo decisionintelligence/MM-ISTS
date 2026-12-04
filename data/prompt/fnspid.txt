@@ -1,0 +1,1 @@
+FNSPID is an irregular multimodal financial forecasting dataset built from public equity market records and associated news summaries. Each entity is a stock ticker. The multivariate time series contains open, high, low, close, adjusted close, and trading volume observations, while the paired text summarizes market news and company or sector context within the history window.

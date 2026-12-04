@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.env
+
+# Data and generated artifacts
+data/ir_dataset/*
+!data/ir_dataset/.gitkeep
+dataset_embeddings/
+logs/
+script_logs/
+save/
+ts-images/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Local MLLM/model folders
+Qwen/
+Qwen2-VL-2B-Instruct/
+deepseek-vl2-tiny/
+DeepSeek-VL2/
+models--*/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
